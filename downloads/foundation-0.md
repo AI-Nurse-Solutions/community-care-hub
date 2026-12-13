@@ -1,5 +1,29 @@
 # Nurse Advantage 2027 | Foundation 0: Digital Citizenship and Community Stewardship
 
+## The Nurse Advantage Steward’s Commitment
+
+Before we ask what AI can do, let’s ask what the person on the other side of our screen can count on us to do. Read along, listen or reflect quietly. Choose one line you want to put into practice today.
+
+> I will protect what has been entrusted to me.
+
+> I will verify before I believe, share or act.
+
+> I will use technology to strengthen human dignity, judgment and agency.
+
+> I will not exploit another person’s vulnerability, trust or aspirations for personal gain.
+
+> I will accept responsibility for what I create, delegate and distribute.
+
+> I will have the courage to stop when something is unsafe, dishonest or uncertain.
+
+> I will share what I learn so that others may become more capable, independent and secure.
+
+> I will leave the community stronger than I found it.
+
+**After the exercise:** Which line guided your decision? What did you stop, check or change because of it?
+
+Participation in the reading is voluntary. No signature or public response is needed. Readiness comes from demonstrating the six practices.
+
 Complete Foundation 0 before advanced AI, automation or entrepreneurship instruction. Demonstrate all six practices on a new example without prompting. Reading the advisory alone is not completion.
 
 Use paper, speech or a partner. Simulate only. No real data, transactions, accounts or messages.
