@@ -47,7 +47,7 @@ Confirm these standard rules, then ask what we'd add:
 - Nothing goes out without a person approving it.
 - Nonpartisan: we serve the cause and community, not a campaign.
 Then help us sort our tasks into:
-- Green: the hub can do it on its own.
+- Green: internal drafts and checks only. No outbound messages or changes to records.
 - Yellow: a person approves first.
 - Red: stop, a leader decides.
 Ask where our data will live and which AI we're using.
@@ -55,9 +55,9 @@ Then ask about our outage plan: who keeps a backup we can carry, who keeps a pri
 
 ## Section 7 — Tailor our agents
 Ask whether we used a Cause Starter Pack and an ADPIE assessment. If we did, start from the helpers our pack and our findings point to: every helper must trace back to something our assessment or SWOT found. If we didn't, start from the four default Community Care Hub agents. Either way, tailor each one to our cause, people, and guardrails. The four defaults are:
-1. Member Welcome & Volunteer Agent: welcomes sign-ups, matches roles, sends reminders, flags volunteers drifting away so a person can reach out.
+1. Member Welcome & Volunteer Agent: drafts welcomes, offers optional roles and flags overdue tasks without profiling volunteers. A person must approve every outgoing message.
 2. Resource Navigator: helps people find services from our verified resource list; sends anyone in crisis to a person.
-3. Event & Outreach Coordinator: handles RSVPs, sign-ups, and reminders.
+3. Event & Outreach Coordinator: drafts event updates and reminders. A person must approve each message before release.
 4. Impact Reporter: drafts our monthly brief on community needs and what we got done.
 Ask whether we also want the optional fifth, a Grant & Partner Writer. Suggest any other agent only if our answers clearly call for it. For each agent, give:
 - Name and one-sentence job.
